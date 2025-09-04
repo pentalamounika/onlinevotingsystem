@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Voting System</title>
+  <link rel="stylesheet" href="onlinevotingcss.css">
+</head>
+<body>
+    <h1>Welcome To Secure Online voting</h1>
+  <div class="language-selector">
+    <label for="language-select" class="language-label">Language:</label>
+    <select id="language-select" onchange="changeLanguage()">
+      <option value="en">English</option>
+      <option value="hi">हिन्दी</option>
+      <option value="ta">தமிழ்</option>
+      <option value="te">తెలుగు</option>
+    </select>
+  </div>
+  <!-- Login Page -->
+  <div class="container" id="login-page">
+    <h2>Login</h2>
+    <input type="text" id="login-voterId" placeholder="Voter ID">
+    <div class="password-container">
+      <input type="password" id="login-password" placeholder="Password">
+      <span class="eye-icon" onclick="togglePasswordVisibility('login-password')">👁️</span>
+    </div>
+    <button onclick="login()">Login</button>
+    <div class="link">
+      <p>Don't have an account? <a href="#" onclick="showRegister()">Register here</a></p>
+    </div>
+  </div>
+  
+
+  <!-- Register Page -->
+  <div class="container" id="register-page" style="display:none;">
+    <h2>Register</h2>
+    <input type="text" id="register-voterId" placeholder="Choose Voter ID">
+    <div class="password-container">
+      <input type="password" id="register-password" placeholder="Password">
+      <span class="eye-icon" onclick="togglePasswordVisibility('register-password')">👁️</span>
+    </div>
+    <div class="password-container">
+      <input type="password" id="register-confirm" placeholder="Confirm Password">
+      <span class="eye-icon" onclick="togglePasswordVisibility('register-confirm')">👁️</span>
+    </div>
+    <button onclick="register()">Register</button>
+    <div class="link">
+      <p>Already have an account? <a href="#" onclick="showLogin()">Login here</a></p>
+    </div>
+  </div>
+
+  <!-- Dashboard -->
+  <div class="container" id="dashboard" style="display:none;">
+    <h2>Welcome to Voting System</h2>
+    <button onclick="showParticipantsPage()">Participants</button>
+    <button onclick="showPeoplePage()">People</button>
+  </div>
+
+  <!-- Participants Page -->
+  <div class="container" id="participants-page" style="display:none;">
+    <h2>Add Participant</h2>
+    <input type="text" id="participant-name" placeholder="Name">
+    <input type="file" id="participant-symbol" placeholder="symbol">
+    <button onclick="addParticipant()">Submit</button>
+    <button onclick="backToDashboard()">Back to Dashboard</button>
+  </div>
+
+  <!-- People Page -->
+  <div class="container" id="people-page" style="display:none;">
+    <h2>Enter Your Details</h2>
+    <input type="text" id="people-voterId" placeholder="Voter ID">
+    <input type="text" id="people-aadhar" placeholder="Aadhar Number">
+    <input type="text" id="people-phone" placeholder="Phone Number">
+    <button onclick="goToVotePage()">Proceed to Vote</button>
+    <button onclick="backToDashboard()">Back to Dashboard</button>
+  </div>
+
+  <!-- Voting Page -->
+  <div class="container" id="vote-page" style="display:none;">
+    <h2>Select a Candidate</h2>
+    <div id="candidates-list"></div>
+    <button onclick="submitVote()">Vote</button>
+  </div>
+
+  <!-- Thank You Page -->
+  <div class="container" id="thankyou-page" style="display:none;">
+    <h2>Thank You for Voting!</h2>
+    <button onclick="backToDashboard()">Back to Dashboard</button>
+  </div>
+  <script src="onlinevotingjs.js"></script>
+</body>
+</html>

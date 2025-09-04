@@ -1,0 +1,84 @@
+h1{
+      text-align: center;
+      font-size:50px;
+      margin-bottom: 20px;
+      margin-top: 20px;
+      color: #333;
+    }
+
+.language-selector {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.language-label {
+  margin-right: 5px;
+  font-weight: bold;
+}
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      background-image: url("https://thumbs.dreamstime.com/z/indian-people-hand-voting-sign-showing-general-election-india-illustration-indian-people-hand-voting-sign-showing-143420393.jpg");
+      background-repeat: repeat;
+      background-size:1500px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 500px;
+      margin:150px auto;
+      margin-top: 100px;
+      background-color: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+    }
+
+    input,select {
+      width: 92.5%;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      width: 50%;
+      padding: 15px;
+      margin: 30px;
+      border-radius: 15px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    .link {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .link a {
+      text-decoration: none;
+      color: #007BFF;
+    }
+
+    .password-container {
+      position: relative;
+    }
+
+    .eye-icon {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+    }
